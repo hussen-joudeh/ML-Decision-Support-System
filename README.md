@@ -61,11 +61,4 @@ The `Out-File -Encoding utf8` form keeps run.txt readable, because a plain `>` i
 2. Follow the numbered sections in src/experiments.py and the short vote in src/knn_scratch.py. Every model is tuned on the same five training folds and the winner has the highest mean fold AUC. The cutoff uses validation. The frozen model scores the holdout and its copies only in section 5.
 3. Compare results/run.txt with report.pdf and experiment_log.md. The app uses the stored column order, medians, pipeline and cutoff.
 
-## AI-use disclosure
 
-This project was prepared with substantial AI assistance.
-
-- OpenAI Codex helped select the dataset, design the validation and cost assumptions, generate the Python implementation and Streamlit interface, run and debug the experiments, and draft the report and defense notes.
-- Claude Code (Anthropic) was then used to audit the project, extend model tuning and the experiments, correct the NumPy KNN and the application, add the KNN tests, revise the report and documentation, and test the final package.
-
-The reported metrics come from actual program runs. The authors are responsible for checking the results and explaining the submitted work.
